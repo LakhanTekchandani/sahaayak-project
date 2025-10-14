@@ -15,19 +15,20 @@ const Profile = () => {
   const fetchProfile = async () => {
     try {
       const token = localStorage.getItem('token');
-      
+
       if (!token) {
         navigate('/login');
         return;
       }
-      const response = await fetch('https://sahaayak-backend-1.onrender.com/api/auth/signup/profile', {
+      const API = process.env.REACT_APP_API_URL || 'https://sahaayak-backend-1.onrender.com';
+      const response = await fetch(`${API}/api/auth/profile`, {
         headers: {
           'Authorization': `Bearer ${token}`
         },
         credentials: "include",
       });
 
-      const data = await res.json();
+      const data = await response.json();
       
       if (data.success) {
         setUser(data.user);
@@ -49,7 +50,8 @@ const Profile = () => {
 
   const handleLogout = async () => {
     try {
-      await fetch("http://localhost:5000/api/auth/logout", {
+      const API = process.env.REACT_APP_API_URL || 'https://sahaayak-backend-1.onrender.com';
+      await fetch(`${API}/api/auth/logout`, {
         method: 'POST',
         credentials: "include",
       });

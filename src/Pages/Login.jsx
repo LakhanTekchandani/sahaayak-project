@@ -15,11 +15,13 @@ const Login = () => {
     setError("");
 
     try {
-      const res = await fetch("https://sahaayak-backend.onrender.com/api/auth/login", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        credentials: "include",
-        body: JSON.stringify({ email, password }),
+     const API = process.env.REACT_APP_API_URL || "https://sahaayak-backend-1.onrender.com";
+const res = await fetch(`${API}/api/auth/login`, {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  credentials: "include",
+  body: JSON.stringify({ email, password }),
+
       });
 
       const data = await res.json();

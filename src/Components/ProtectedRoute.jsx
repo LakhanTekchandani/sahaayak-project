@@ -20,7 +20,7 @@ const ProtectedRoute = ({ children }) => {
     }
 
     try {
-      const response = await fetch('https://sahaayak-backend-1.onrender.com/api/auth/signup/profile', {
+      const response = await fetch('https://sahaayak-backend-1.onrender.com/api/auth/profile', {
         headers: {
           'Authorization': `Bearer ${token}`
         },

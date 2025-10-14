@@ -67,7 +67,8 @@ const Buyer = () => {
     setError("");
 
     try {
-      const response = await fetch('https://sahaayak-backend-1.onrender.com/api/auth/signup/buyer', {
+      const API = process.env.REACT_APP_API_URL || 'https://sahaayak-backend-1.onrender.com';
+      const response = await fetch(`${API}/api/auth/signup/buyer`, {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json' 

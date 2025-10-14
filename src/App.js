@@ -5,7 +5,7 @@ import Mentorship from "./Pages/Mentorship";
 import Learning from "./Pages/Learning";
 import Marketplace from "./Pages/Marketplace";
 import Community from "./Pages/Community";
-import Signup from "./Pages/Sign up";
+import Signup from "./Pages/Signup";
 import Entrepreneur from"./Pages/Entrepreneur";
 import Mentor from "./Pages/Mentor";
 import Buyer from "./Pages/Buyer";
@@ -20,19 +20,19 @@ import "./App.css";
 function App() {
   return (
       <Routes>
-        <Route path="/" element={<Landing />} />
-        <Route path="/Mentorship" element={<Mentorship />} />
-        <Route path="/Learning" element={<Learning />} />
-        <Route path="/Marketplace" element={<Marketplace />} />
-        <Route path="/Community" element={<Community />} /> 
-        <Route path="/Sign up"  element={<Signup/>}/>
-        <Route path="/Entrepreneur" element={<Entrepreneur/>}/>
-        <Route path="/Mentor" element={<Mentor/>}/>
-        <Route path="/Buyer" element={<Buyer/>}/>
-        <Route path="/Login" element={<Login/>}/>
-        <Route path="/Profile" element={<Profile/>}/>
-        <Route path="/ForgotPassword" element={<ForgotPassword/>}/>
-        <Route path="/UsersList" element={<UsersList/>}/>
+  <Route path="/" element={<Landing />} />
+  <Route path="/mentorship" element={<Mentorship />} />
+  <Route path="/learning" element={<Learning />} />
+  <Route path="/marketplace" element={<Marketplace />} />
+  <Route path="/community" element={<Community />} /> 
+  <Route path="/signup"  element={<Signup/>}/>
+  <Route path="/entrepreneur" element={<Entrepreneur/>}/>
+  <Route path="/mentor" element={<Mentor/>}/>
+  <Route path="/buyer" element={<Buyer/>}/>
+  <Route path="/login" element={<Login/>}/>
+  <Route path="/profile" element={<Profile/>}/>
+  <Route path="/forgotpassword" element={<ForgotPassword/>}/>
+  <Route path="/userslist" element={<UsersList/>}/>
           <Route 
           path="/profile" 
           element={
