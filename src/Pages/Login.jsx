@@ -15,7 +15,7 @@ const Login = () => {
     setError("");
 
     try {
-      const res = await fetch("http://localhost:5000/api/auth/login", {
+      const res = await fetch("https://sahaayak-backend.onrender.com/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
@@ -36,7 +36,7 @@ const Login = () => {
     } catch (error) {
       console.error('Login Error:', error);
       setError("Network error. Please check if backend is running!");
-      alert("❌ Cannot connect to server. Make sure backend is running on port 5000");
+      alert("❌ Cannot connect to server. Please check your internet or backend status.");
     } finally {
       setLoading(false);
     }
