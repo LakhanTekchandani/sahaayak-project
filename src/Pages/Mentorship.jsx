@@ -66,7 +66,7 @@ const Mentorship = () => {
       </a>
     </div>
   ) : (
-    <a href="/sign up">
+    <a href="signup">
       <button className="login1">Signup</button>
     </a>
   )}
@@ -125,7 +125,7 @@ const Mentorship = () => {
      
     </div>
   ) : (
-    <a href="/sign up">
+    <a href="signup">
       <button className="login">Signup</button>
     </a>
   )}
